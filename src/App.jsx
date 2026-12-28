@@ -26,7 +26,7 @@ export default function App() {
   return (
     <main className="container">
       <p className="eyebrow">REACT + DEVOPS PRACTICE</p>
-      <h1>My DevOps Task Tracker</h1>
+      <h1>DevOps CI/CD Deployment Successful!</h1>
       <p className="intro">A tiny React app to practise building, containerising and deploying.</p>
 
       <form onSubmit={addTask}>
