@@ -55,6 +55,7 @@ jobs:
           aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
           aws-region: ap-southeast-2
 
+      
       # 9. Deploy through AWS Systems Manager
       - name: Deploy to EC2
         run: |
